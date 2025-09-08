@@ -1,0 +1,17 @@
+body {
+  margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  background: #fafafa;
+  color: #333;
+}
+
+button {
+  background: #0b6b3a;
+  color: white;
+  border: none;
+  border-radius: 4px;
+}
+button:disabled {
+  background: #888;
+  color: #eee;
+}
